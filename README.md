@@ -175,8 +175,11 @@ Open your browser and navigate to [http://kaito.example.com](http://kaito.exampl
 Create a ConfigMap with KubeCon NA 2025 schedule data:
 
 ```bash
-# Download and create ConfigMap from KubeCon schedule ICS file
+# Option 1: Using curl to fetch ICS file directly
 kubectl create configmap calendar-data --from-file=all.ics=<(curl -s https://kccncna2025.sched.com/all.ics)
+
+# Option 2: Using a file downloaded previously
+kubectl create configmap calendar-data --from-file=all.ics=src/sched/all.ics
 ```
 
 Deploy the RAG indexing workflow:
