@@ -16,13 +16,14 @@ spec:
     allowedRoutes:
       namespaces:
         from: Same
-  - name: https
-    port: 443
-    protocol: HTTPS
-    tls:
-      mode: Terminate
-      certificateRefs:
-      - name: wildcard-tls
-    allowedRoutes:
-      namespaces:
-        from: Same
+  # Uncomment if HTTPS is needed
+  # - name: https
+  #   port: 443
+  #   protocol: HTTPS
+  #   tls:
+  #     mode: Terminate
+  #     certificateRefs:
+  #     - name: wildcard-tls
+  #   allowedRoutes:
+  #     namespaces:
+  #       from: Same
