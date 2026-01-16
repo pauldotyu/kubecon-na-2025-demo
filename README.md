@@ -182,7 +182,7 @@ kubectl create configmap calendar-data --from-file=all.ics=<(curl -s https://kcc
 Deploy the RAG indexing workflow:
 
 ```bash
-kubectl apply -k infra/k8s/overlays/kaito-ragcl
+kubectl apply -k infra/k8s/overlays/kaito-rag
 ```
 
 Wait for RAGEngine to be fully ready:
@@ -308,7 +308,7 @@ cd infra/azure
 terraform destroy -auto-approve
 
 # Remove host file entry
-sudo sed -i.bak '/kaito.aks.rocks/d' /etc/hosts
+sudo sed -i.bak '/kaito.example.com/d' /etc/hosts
 ```
 
 ## 🐛 Troubleshooting
